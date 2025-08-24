@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* .nav{
+    margin-left: 50px;
+}
+.nav img{
+    margin-top: 10px;
+    margin-left: 0;
+}
+li{
+    margin: 10px;
+}
+ul .icon{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+} */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden; /* Hide unwanted scrollbars */
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  border-bottom: 1px solid #ddd;
+  /* position: fixed;
+  top: 0; */
+ 
+  position:sticky;
+  top: 0;
+  background-color: white;
+}
+
+/* Group logo and links */
+.ll {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+  margin: 15px;
+}
+
+
+.links {
+  margin-left: 20px;
+}
+
+.links a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: rgb(139, 134, 134);
+ 
+}
+
+.links a:hover {
+  color: black;
+}
+
+.icons i {
+  margin-left: 15px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.text-hover-secondary:hover {
+  color: var(--bs-secondary) !important;
+}
+
+/* .offcanvas-body {
+    overflow-y: auto;
+  }
+
+   .offcanvas-custom {
+    top: 70px; 
+    height: calc(100% - 70px); /
+  } */
+
+  ul .we a{
+   
+    font-size:20px;
+    color: black;
+  }
+  .we a:hover {
+      color: rgb(139, 134, 134);
+  }
+  .wee a:hover {
+      color: rgb(139, 134, 134);
+  }
+  .col-6 img{
+    padding-left: 60px;
+  }
+  .se a{
+    color: black;
+  }
+
+  .se a:hover {
+      color: rgb(139, 134, 134);
+  }
+  .see a:hover {
+      color: rgb(139, 134, 134);
+  }
+
+
+section{
+    width: 100%;
+  height:600px;
+  display: block;
+}
+.text p{
+  position: absolute;
+  top: 45%; left: 15%;
+  transform: translate(-60%, -50%);
+  /* font-family: 'Arial Black', 'Helvetica Neue', sans-serif; */
+  font-size: 48px; /* adjust as needed */
+  font-weight: 100px;
+  /* letter-spacing: 2px; */
+  color: black;
+  margin-left: 5px;
+  font-family: "Libertinus Serif", serif;
+  font-weight: 600;
+  
+  
+}
+
+.text{
+  display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 20px 40px;
+}
+.left{
+  max-width: 50%;
+}
+ .left h4 {
+      margin: 0;
+      font-size: 14px;
+      /* font-weight: bold; */
+      color: black;
+    }
+
+     .left p {
+      /* margin: 5px 0 0 0; */
+      font-size: 13px;
+      color: rgb(139, 134, 134);
+      margin-top: 320px;
+      margin-left: 45px;
+      padding-top: 15px;
+
+    }
+
+    .right a{
+      font-size: 14px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      color: black;
+      text-decoration: none;
+    }
+    .right a:hover{
+      color: rgb(139, 134, 134);
+    }
+    .line{
+       border-top: 1px solid #ccc;
+      width: 100%;
+    }
+
+    .img{
+      height: 1145px;
+    }
+
+    .SWEAT{
+      padding-left: 300px;
+     margin-bottom: 1%;
+    }
+    .SWEAT:hover{
+      text-decoration: underline;
+    }
+    .EXPO{
+      font-size: 15px;
+      padding-left: 300px;
+
+    }
+    .jeans{
+      padding-right: 300px;
+      margin-bottom: 1%
+    }
+    .jeans:hover{
+      text-decoration: underline;
+    }
+.expo{
+  font-size: 15px;
+}
+.read{
+  text-decoration: underline;
+}
+.read:hover{
+  color:rgb(139, 134, 134) ;
+}
+
+.cha{
+  text-decoration: underline;
+  padding-left: 20px;
+
+}
+.cha:hover{
+  color:rgb(139, 134, 134) ;
+}
+.foot{
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+}
+.foot ul i{
+  
+  font-size: 20px;
+  padding-left: 50px;
+}
+
+    
